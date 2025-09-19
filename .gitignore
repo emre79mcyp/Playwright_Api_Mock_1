@@ -1,0 +1,36 @@
+
+# Node.js dependencies
+node_modules/
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Playwright test outputs
+test-results/
+playwright-report/
+blob-report/
+trace.zip
+*.trace.zip
+*.webm
+*.mp4
+
+# Coverage reports
+coverage/
+
+# Environment files
+.env
+.env.*
+
+# Logs
+logs/
+*.log
+
+# IDE/project files
+.vscode/
+.idea/
+*.iml
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+

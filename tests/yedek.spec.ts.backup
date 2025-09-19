@@ -1,0 +1,11 @@
+test.beforeEach(async ({ page }) => {
+    await page.route('https://*-**/api/tags', async (route) => {
+        await route.fulfill({
+            body: JSON.stringify(tags),
+        });
+    });
+
+    await page.goto('https://conduit.bondaracademy.com/', {
+        waitUntil: 'networkidle',
+    });
+});
